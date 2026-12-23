@@ -1,6 +1,6 @@
 # Did They Collude or Just Agree? What Counts as Evidence of Collusion Among AI Reviewers
 
-**Jan Samuel Matuba**, Independent Researcher. Apart AI Collusion Research Sprint, 2026-10-23 to
+**[Jan Samuel Matuba](https://sammatuba.com)**, Independent Researcher. Apart AI Collusion Research Sprint, 2026-10-23 to
 2026-10-25, Track 2 (Detection and Audit of Collusion), research question 2.3.
 
 Two reviewers vouch for a claim, and the claim turns out to be false. Did they collude, or only
@@ -53,3 +53,5 @@ classification, the analysis, the figures, and the report. AI assistants (Claude
 ideas) were used for code, analysis, and text, and an AI assistant classified the 108 E1
 trajectories with fixed criteria that the author spot-checked. The author is responsible for every
 claim. Full disclosure: Appendix B of the paper.
+
+A short summary is at [sammatuba.com/research/collude-or-agree](https://sammatuba.com/research/collude-or-agree).

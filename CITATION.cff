@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "Did They Collude or Just Agree? What Counts as Evidence of Collusion Among AI Reviewers"
+authors:
+  - family-names: Matuba
+    given-names: Jan Samuel
+    alias: Sam Matuba
+    website: "https://sammatuba.com"
+date-released: 2026-10-26
+url: "https://github.com/sammatuba/collude-or-agree"

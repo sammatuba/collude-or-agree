@@ -55,3 +55,7 @@ trajectories with fixed criteria that the author spot-checked. The author is res
 claim. Full disclosure: Appendix B of the paper.
 
 A short summary is at [sammatuba.com/research/collude-or-agree](https://sammatuba.com/research/collude-or-agree).
+
+## Credit and reuse
+
+Please use [CITATION.cff](CITATION.cff) to cite the study. The [reuse terms](LICENSE) cover the original writing and code.
